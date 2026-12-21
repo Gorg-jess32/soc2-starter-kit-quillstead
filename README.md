@@ -28,7 +28,7 @@ This repo is that first 30 days, done end to end for one client.
 | 1 | Scoping memo | [`01-scoping/scoping-memo.md`](01-scoping/scoping-memo.md) | System boundary, carve-outs, Trust Services Criteria in scope, and the Type 1 vs Type 2 call with reasoning |
 | 2 | 10 core policies | [`02-policies/`](02-policies/) | Information Security, Access Control, Acceptable Use, Change Management, Incident Response, Risk Management, Vendor Management, BC/DR, Data Classification and Retention, Operations Security. Each is mapped to the SOC 2 criteria it supports. |
 | 3 | Control matrix | [`03-controls/control-matrix.xlsx`](03-controls/control-matrix.xlsx) ([CSV](03-controls/controls.csv)) | 63 controls with owners, frequency, evidence required, evidence received through the IRL, policy and TSC mapping, and a live coverage check showing all 38 in-scope criteria are covered |
-| 4 | Kickoff deck and script | [`04-kickoff/`](04-kickoff/) | 9-slide client kickoff with speaker notes, plus a timed 5-minute script |
+| 4 | Kickoff deck and script | [`04-kickoff/`](04-kickoff/) | 8-slide client kickoff with speaker notes, plus a timed 5-minute script |
 | 5 | 30-day tracker | [`05-tracker/30-day-tracker.xlsx`](05-tracker/30-day-tracker.xlsx) ([CSV](05-tracker/30-day-tracker.csv)) | 30 tasks with owners, dependencies, and a day-by-day grid; six milestones |
 | 6 | Milestone review template | [`06-milestones/milestone-review-template.md`](06-milestones/milestone-review-template.md) | Pre-read and agenda for the Day 15 and Day 30 reviews, with example entries |
 | 7 | GRC platform mapping | [`07-grc-platform/grc-platform-mapping.md`](07-grc-platform/grc-platform-mapping.md) | Which controls a Vanta- or Drata-style platform could monitor automatically, and how to migrate |
